@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Common Ground · Tool Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Original inline vector silhouettes. There are no external image or font requests. -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-drill" viewBox="0 0 160 130">
+      <path d="M70 37h49c12 0 19 7 19 18v13c0 11-7 18-19 18H99l-7 13H57c-8 0-12-4-12-12V58h-9V37z" fill="currentColor"/>
+      <rect x="34" y="45" width="19" height="29" rx="6" fill="currentColor"/>
+      <path d="M42 74h26l4 13H42z" fill="currentColor"/>
+      <rect x="55" y="94" width="40" height="24" rx="5" fill="currentColor"/>
+      <path d="M79 58h60" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      <path d="M61 49h34" fill="none" stroke="var(--card-bg)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+    <symbol id="icon-sander" viewBox="0 0 160 130">
+      <rect x="19" y="77" width="122" height="27" rx="12" fill="currentColor"/>
+      <path d="M58 76c4-27 21-42 45-42 25 0 41 16 44 42z" fill="currentColor"/>
+      <rect x="72" y="62" width="46" height="15" rx="7" fill="currentColor"/>
+      <path d="M41 36c8-9 17-15 28-18" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+      <path d="M32 97h100" fill="none" stroke="var(--card-bg)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <circle cx="125" cy="66" r="11" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-saw" viewBox="0 0 160 130">
+      <circle cx="92" cy="74" r="43" fill="none" stroke="currentColor" stroke-width="11"/>
+      <circle cx="92" cy="74" r="12" fill="currentColor"/>
+      <path d="M41 99h78l12 17H50z" fill="currentColor"/>
+      <path d="M59 30h42c11 0 18 7 18 18v16H66z" fill="currentColor"/>
+      <path d="M66 24h30c10 0 10 12 0 12H66c-10 0-10-12 0-12" fill="currentColor"/>
+      <path d="M92 42v20" fill="none" stroke="var(--card-bg)" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+    <symbol id="icon-ladder" viewBox="0 0 160 130">
+      <path d="M43 117 58 14h15l-15 103zM102 117 117 14h-15L87 117z" fill="currentColor"/>
+      <rect x="49" y="35" width="68" height="10" rx="4" fill="currentColor" transform="rotate(-3 83 40)"/>
+      <rect x="47" y="66" width="70" height="10" rx="4" fill="currentColor"/>
+      <rect x="44" y="96" width="71" height="10" rx="4" fill="currentColor" transform="rotate(2 79 101)"/>
+    </symbol>
+    <symbol id="icon-tiller" viewBox="0 0 160 130">
+      <circle cx="55" cy="92" r="24" fill="none" stroke="currentColor" stroke-width="11"/>
+      <path d="M55 68 82 49l32 42" fill="none" stroke="currentColor" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M43 40h48l11 10H48z" fill="currentColor"/>
+      <path d="M96 88l34 9M99 102l30 1M90 109l21 12" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="55" cy="92" r="7" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-washer" viewBox="0 0 160 130">
+      <rect x="27" y="39" width="74" height="66" rx="12" fill="currentColor"/>
+      <circle cx="63" cy="67" r="20" fill="none" stroke="var(--card-bg)" stroke-width="5" opacity=".6"/>
+      <circle cx="43" cy="109" r="12" fill="currentColor"/>
+      <circle cx="86" cy="109" r="12" fill="currentColor"/>
+      <path d="M100 55h34l12 15v27h-10" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M133 83l10-7" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+      <path d="M33 71h22" fill="none" stroke="var(--card-bg)" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+    <symbol id="icon-tilecutter" viewBox="0 0 160 130">
+      <rect x="18" y="94" width="124" height="15" rx="5" fill="currentColor"/>
+      <path d="M36 92h84" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+      <path d="M45 78V26h11v52zM96 78V26h11v52z" fill="currentColor"/>
+      <path d="M49 49h59" fill="none" stroke="currentColor" stroke-width="8"/>
+      <path d="M84 42 115 22" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="117" cy="21" r="7" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-heatgun" viewBox="0 0 160 130">
+      <path d="M38 38h55c10 0 16 6 16 16v12c0 10-6 16-16 16H81l-8 37H50l6-37H38z" fill="currentColor"/>
+      <path d="M110 48h18l14 12-14 11h-18z" fill="currentColor"/>
+      <rect x="106" y="54" width="25" height="7" rx="3" fill="var(--card-bg)" opacity=".55"/>
+      <path d="M64 82v16" fill="none" stroke="var(--card-bg)" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+      <path d="M124 43l18-8M124 78l18 9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <div id="app" class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><span>CG</span></div>
+        <div>
+          <p class="eyebrow">Common Ground · Neighbourhood Tool Library</p>
+          <h1>The tool shelf</h1>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="snapshotPill" class="snapshot-pill">Shelf snapshot</span>
+        <button id="helpButton" class="ghost-button" type="button">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm-2.2-8.7a2.3 2.3 0 1 1 3.4 2c-.8.5-1.2 1-1.2 1.9M10 14.4h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          Help &amp; tour
+        </button>
+      </div>
+    </header>
+
+    <section class="summary" aria-label="Live shelf summary">
+      <article class="summary-card tone-available">
+        <span class="summary-kicker">Ready to lend</span>
+        <strong id="statAvailable">—</strong>
+        <span class="summary-note">on the shelf</span>
+      </article>
+      <article class="summary-card tone-onloan">
+        <span class="summary-kicker">Out in the neighbourhood</span>
+        <strong id="statOnLoan">—</strong>
+        <span class="summary-note">active loans</span>
+      </article>
+      <article class="summary-card tone-overdue">
+        <span class="summary-kicker"><span class="live-dot" aria-hidden="true"></span>Overdue now</span>
+        <strong id="statOverdue">—</strong>
+        <span class="summary-note" id="overdueNote">compare due dates with the snapshot</span>
+      </article>
+      <article class="summary-card tone-maintenance">
+        <span class="summary-kicker">Blocked from lending</span>
+        <strong id="statMaintenance">—</strong>
+        <span class="summary-note">in the hold bay</span>
+      </article>
+    </section>
+
+    <main class="workspace">
+      <section class="shelf-panel" aria-labelledby="shelfHeading">
+        <div class="shelf-header">
+          <div>
+            <p class="section-kicker">Circulation shelf</p>
+            <h2 id="shelfHeading">Pick an item off the wall</h2>
+          </div>
+          <div class="filter-tabs" role="group" aria-label="Filter the circulation shelf">
+            <button type="button" class="filter-tab" data-filter="all">All</button>
+            <button type="button" class="filter-tab" data-filter="available">Available</button>
+            <button type="button" class="filter-tab" data-filter="onloan">On loan</button>
+            <button type="button" class="filter-tab" data-filter="overdue">Overdue</button>
+          </div>
+        </div>
+
+        <div id="shelfStatus" class="shelf-status" role="status">Opening the workshop…</div>
+        <div id="circulation" class="shelf-grid" aria-live="polite"></div>
+
+        <section class="hold-lane" aria-labelledby="holdHeading">
+          <div class="hold-copy">
+            <p class="section-kicker">Isolated lane</p>
+            <h2 id="holdHeading">Maintenance hold bay</h2>
+            <p class="hold-description">Items here have failed inspection or are waiting for repair. The desk refuses to lend them until a staff pass clears them.</p>
+          </div>
+          <div class="hold-count"><span id="holdCount">0</span><small>held</small></div>
+          <div id="holds" class="holds-grid" aria-live="polite"></div>
+        </section>
+
+        <p class="shelf-footnote">Dates are pinned to the shelf snapshot so return rings and summaries can be checked against the fixture. Open Help to replay the hands-on tour.</p>
+      </section>
+
+      <aside class="desk" aria-labelledby="deskHeading">
+        <div class="desk-header">
+          <div>
+            <p class="section-kicker">Front desk</p>
+            <h2 id="deskHeading">Write up a loan</h2>
+          </div>
+          <div class="desk-stamp" aria-hidden="true">OPEN</div>
+        </div>
+        <div id="deskBody" class="desk-body" aria-live="polite"></div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <div id="tour" class="tour-backdrop" hidden>
+    <section class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tourTitle" tabindex="-1">
+      <div class="tour-topline">
+        <span class="tour-tag">Hands-on tour</span>
+        <button id="tourClose" class="tour-close" type="button" aria-label="Close tour">×</button>
+      </div>
+      <div class="tour-steps" id="tourSteps" aria-hidden="true"></div>
+      <h2 id="tourTitle"></h2>
+      <div id="tourBody" class="tour-body"></div>
+      <div class="tour-footer">
+        <button id="tourSkip" class="text-button" type="button">Skip tour</button>
+        <div class="tour-nav">
+          <button id="tourBack" class="secondary-button compact" type="button">Back</button>
+          <button id="tourNext" class="primary-button compact" type="button">Next</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

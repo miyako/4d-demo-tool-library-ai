@@ -34,3 +34,8 @@ Resources/*.lproj/syntax*.json
 
 # Runtime/test scratch output
 /output/
+/compile.json
+/test-report.json
+/test-status.txt
+/seed-error.log
+/gui-walk.txt

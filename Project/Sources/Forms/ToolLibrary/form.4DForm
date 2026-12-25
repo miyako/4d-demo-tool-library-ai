@@ -1,0 +1,34 @@
+{
+  "$4d": {
+    "version": "1",
+    "kind": "form"
+  },
+  "windowSizingX": "variable",
+  "windowSizingY": "variable",
+  "windowMinWidth": 1040,
+  "windowMinHeight": 680,
+  "windowMaxWidth": 32767,
+  "windowMaxHeight": 32767,
+  "rightMargin": 0,
+  "bottomMargin": 0,
+  "events": ["onLoad", "onTimer"],
+  "windowTitle": "Common Ground - Tool Library",
+  "destination": "detailScreen",
+  "method": "method.4dm",
+  "pages": [
+    { "objects": {} },
+    {
+      "objects": {
+        "ShelfWeb": {
+          "type": "webArea",
+          "left": 0,
+          "top": 0,
+          "width": 1440,
+          "height": 860,
+          "webEngine": "embedded",
+          "methodsAccessibility": "all"
+        }
+      }
+    }
+  ]
+}
